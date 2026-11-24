@@ -1,0 +1,11 @@
+/Users/sandugashss/lr15-patterns/variant-classes/bin/Debug/net10.0/VariantClasses.deps.json
+/Users/sandugashss/lr15-patterns/variant-classes/bin/Debug/net10.0/VariantClasses.dll
+/Users/sandugashss/lr15-patterns/variant-classes/bin/Debug/net10.0/VariantClasses.pdb
+/Users/sandugashss/lr15-patterns/variant-classes/obj/Debug/net10.0/VariantClasses.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sandugashss/lr15-patterns/variant-classes/obj/Debug/net10.0/VariantClasses.AssemblyInfoInputs.cache
+/Users/sandugashss/lr15-patterns/variant-classes/obj/Debug/net10.0/VariantClasses.AssemblyInfo.cs
+/Users/sandugashss/lr15-patterns/variant-classes/obj/Debug/net10.0/VariantClasses.csproj.CoreCompileInputs.cache
+/Users/sandugashss/lr15-patterns/variant-classes/obj/Debug/net10.0/VariantClasses.dll
+/Users/sandugashss/lr15-patterns/variant-classes/obj/Debug/net10.0/refint/VariantClasses.dll
+/Users/sandugashss/lr15-patterns/variant-classes/obj/Debug/net10.0/VariantClasses.pdb
+/Users/sandugashss/lr15-patterns/variant-classes/obj/Debug/net10.0/ref/VariantClasses.dll

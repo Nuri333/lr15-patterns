@@ -1,0 +1,11 @@
+/Users/sandugashss/lr15-patterns/immutable/bin/Debug/net10.0/ImmutableDemo.deps.json
+/Users/sandugashss/lr15-patterns/immutable/bin/Debug/net10.0/ImmutableDemo.dll
+/Users/sandugashss/lr15-patterns/immutable/bin/Debug/net10.0/ImmutableDemo.pdb
+/Users/sandugashss/lr15-patterns/immutable/obj/Debug/net10.0/ImmutableDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sandugashss/lr15-patterns/immutable/obj/Debug/net10.0/ImmutableDemo.AssemblyInfoInputs.cache
+/Users/sandugashss/lr15-patterns/immutable/obj/Debug/net10.0/ImmutableDemo.AssemblyInfo.cs
+/Users/sandugashss/lr15-patterns/immutable/obj/Debug/net10.0/ImmutableDemo.csproj.CoreCompileInputs.cache
+/Users/sandugashss/lr15-patterns/immutable/obj/Debug/net10.0/ImmutableDemo.dll
+/Users/sandugashss/lr15-patterns/immutable/obj/Debug/net10.0/refint/ImmutableDemo.dll
+/Users/sandugashss/lr15-patterns/immutable/obj/Debug/net10.0/ImmutableDemo.pdb
+/Users/sandugashss/lr15-patterns/immutable/obj/Debug/net10.0/ref/ImmutableDemo.dll

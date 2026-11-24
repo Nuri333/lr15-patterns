@@ -1,0 +1,11 @@
+/Users/sandugashss/lr15-patterns/variant-language/bin/Debug/net10.0/VariantLanguage.deps.json
+/Users/sandugashss/lr15-patterns/variant-language/bin/Debug/net10.0/VariantLanguage.dll
+/Users/sandugashss/lr15-patterns/variant-language/bin/Debug/net10.0/VariantLanguage.pdb
+/Users/sandugashss/lr15-patterns/variant-language/obj/Debug/net10.0/VariantLanguage.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sandugashss/lr15-patterns/variant-language/obj/Debug/net10.0/VariantLanguage.AssemblyInfoInputs.cache
+/Users/sandugashss/lr15-patterns/variant-language/obj/Debug/net10.0/VariantLanguage.AssemblyInfo.cs
+/Users/sandugashss/lr15-patterns/variant-language/obj/Debug/net10.0/VariantLanguage.csproj.CoreCompileInputs.cache
+/Users/sandugashss/lr15-patterns/variant-language/obj/Debug/net10.0/VariantLanguage.dll
+/Users/sandugashss/lr15-patterns/variant-language/obj/Debug/net10.0/refint/VariantLanguage.dll
+/Users/sandugashss/lr15-patterns/variant-language/obj/Debug/net10.0/VariantLanguage.pdb
+/Users/sandugashss/lr15-patterns/variant-language/obj/Debug/net10.0/ref/VariantLanguage.dll
